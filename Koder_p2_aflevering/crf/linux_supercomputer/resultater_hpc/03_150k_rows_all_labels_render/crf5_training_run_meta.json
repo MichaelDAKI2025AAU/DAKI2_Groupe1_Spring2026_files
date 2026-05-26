@@ -1,0 +1,892 @@
+{
+  "run_name": "single_val_150k_with_test_c1_0.2_c2_0.05_tfalse",
+  "args": {
+    "parquet_path": "/work/crf5_supercomputer/0000.parquet",
+    "model_output_path": "",
+    "output_dir": "/work/crf5_supercomputer/crf5_hpc_runs",
+    "run_name": "single_val_150k_with_test_c1_0.2_c2_0.05_tfalse",
+    "dev_mode": false,
+    "max_rows": 150000,
+    "sample_mode": "random",
+    "sample_random_state": 42,
+    "test_size": 0.1,
+    "n_splits": 1,
+    "single_val_size": 0.1,
+    "n_jobs": 1,
+    "max_workers": 1,
+    "memory_limit_gb": 80.0,
+    "skip_cv": false,
+    "skip_final_train": false,
+    "skip_test": false,
+    "no_save": false,
+    "diagnostics_only": false,
+    "examples": 5,
+    "memory_estimate_sample_rows": 200,
+    "max_estimated_build_gb": 35.0,
+    "allow_large_memory_build": false,
+    "drop_noisy_dev_samples": false,
+    "c1": 0.2,
+    "c2": 0.05,
+    "max_iterations": 150,
+    "all_possible_transitions": false
+  },
+  "max_rows_resolved": 150000,
+  "n_splits_resolved": 1,
+  "crf_config": {
+    "algorithm": "lbfgs",
+    "c1": 0.2,
+    "c2": 0.05,
+    "max_iterations": 150,
+    "all_possible_transitions": false
+  },
+  "n_jobs_requested": 1,
+  "max_workers": 1,
+  "n_jobs_after_cap": 1,
+  "inner_threads_per_worker": 1,
+  "memory_limit_gb": 80.0,
+  "memory_limit_status": "active:85899345920",
+  "model_output_path": "/work/crf5_supercomputer/crf5_hpc_runs/single_val_150k_with_test_c1_0.2_c2_0.05_tfalse/crf_pii_model_v5.pkl",
+  "saved_model": true,
+  "cv_summary": {
+    "macro_precision_mean": 0.6026270586033522,
+    "macro_recall_mean": 0.693310115234632,
+    "macro_f1_mean": 0.562198341990334,
+    "entity_f1_mean": 0.7160390826334427,
+    "n_folds": 1.0
+  },
+  "test_summary": {
+    "token": {
+      "per_label": {
+        "B-ACCOUNT_NUMBER": {
+          "precision": 0.8333333333333334,
+          "recall": 0.7768052516411379,
+          "f1": 0.8040770101925255,
+          "support": 914
+        },
+        "B-API_KEY": {
+          "precision": 0.825,
+          "recall": 0.6470588235294118,
+          "f1": 0.7252747252747253,
+          "support": 51
+        },
+        "B-BANK_ACCOUNT_NUMBER": {
+          "precision": 0.6727272727272727,
+          "recall": 0.7254901960784313,
+          "f1": 0.6981132075471698,
+          "support": 51
+        },
+        "B-BUILDING_NUMBER": {
+          "precision": 0.8211678832116789,
+          "recall": 0.6364922206506365,
+          "f1": 0.7171314741035857,
+          "support": 707
+        },
+        "B-CITY": {
+          "precision": 0.9033214709371293,
+          "recall": 0.8372732270478285,
+          "f1": 0.8690442225392296,
+          "support": 1819
+        },
+        "B-COMPANY": {
+          "precision": 0.6126482213438735,
+          "recall": 0.4250457038391225,
+          "f1": 0.5018888289260658,
+          "support": 1094
+        },
+        "B-COORDINATES": {
+          "precision": 0.7428571428571429,
+          "recall": 0.5909090909090909,
+          "f1": 0.6582278481012658,
+          "support": 44
+        },
+        "B-CREDIT_CARD_CVV": {
+          "precision": 0.5714285714285714,
+          "recall": 0.4166666666666667,
+          "f1": 0.4819277108433735,
+          "support": 48
+        },
+        "B-CREDIT_CARD_NUMBER": {
+          "precision": 0.9088,
+          "recall": 0.9342105263157895,
+          "f1": 0.9213300892133008,
+          "support": 608
+        },
+        "B-CUSTOMER_ID": {
+          "precision": 0.6727272727272727,
+          "recall": 0.5967741935483871,
+          "f1": 0.6324786324786325,
+          "support": 62
+        },
+        "B-DATE": {
+          "precision": 0.7085463842220598,
+          "recall": 0.6486125041792042,
+          "f1": 0.6772560656310002,
+          "support": 2991
+        },
+        "B-DATETIME": {
+          "precision": 0.4642857142857143,
+          "recall": 0.41935483870967744,
+          "f1": 0.4406779661016949,
+          "support": 31
+        },
+        "B-DATE_OF_BIRTH": {
+          "precision": 0.8402860548271752,
+          "recall": 0.7654723127035831,
+          "f1": 0.8011363636363636,
+          "support": 921
+        },
+        "B-DRIVER_LICENSE_NUMBER": {
+          "precision": 0.8487261146496815,
+          "recall": 0.8473767885532592,
+          "f1": 0.8480509148766905,
+          "support": 629
+        },
+        "B-EMAIL": {
+          "precision": 0.9731743666169895,
+          "recall": 0.962180746561886,
+          "f1": 0.96764633242776,
+          "support": 2036
+        },
+        "B-EMPLOYEE_ID": {
+          "precision": 0.6842105263157895,
+          "recall": 0.639344262295082,
+          "f1": 0.6610169491525424,
+          "support": 61
+        },
+        "B-FIRST_NAME": {
+          "precision": 0.7975980219003885,
+          "recall": 0.7813148788927335,
+          "f1": 0.7893724873273903,
+          "support": 2890
+        },
+        "B-FULL_NAME": {
+          "precision": 0.5448309652131308,
+          "recall": 0.45203252032520325,
+          "f1": 0.4941124194623417,
+          "support": 2460
+        },
+        "B-IBAN": {
+          "precision": 0.6404494382022472,
+          "recall": 0.7702702702702703,
+          "f1": 0.6993865030674846,
+          "support": 74
+        },
+        "B-ID_CARD_NUMBER": {
+          "precision": 0.8299776286353467,
+          "recall": 0.8470319634703196,
+          "f1": 0.8384180790960452,
+          "support": 876
+        },
+        "B-IPV4": {
+          "precision": 0.6923076923076923,
+          "recall": 0.7058823529411765,
+          "f1": 0.6990291262135923,
+          "support": 51
+        },
+        "B-IPV6": {
+          "precision": 0.6949152542372882,
+          "recall": 0.82,
+          "f1": 0.7522935779816514,
+          "support": 50
+        },
+        "B-LAST_NAME": {
+          "precision": 0.7677089980855137,
+          "recall": 0.6054353296426774,
+          "f1": 0.6769836803601575,
+          "support": 1987
+        },
+        "B-PASSPORT_NUMBER": {
+          "precision": 0.4696969696969697,
+          "recall": 0.49206349206349204,
+          "f1": 0.4806201550387597,
+          "support": 63
+        },
+        "B-PASSWORD": {
+          "precision": 0.8987993138936535,
+          "recall": 0.8632619439868204,
+          "f1": 0.880672268907563,
+          "support": 607
+        },
+        "B-PHONE_NUMBER": {
+          "precision": 0.9378990133488102,
+          "recall": 0.9556475458308693,
+          "f1": 0.9466900995899239,
+          "support": 1691
+        },
+        "B-PIN_NUMBER": {
+          "precision": 0.6470588235294118,
+          "recall": 0.2682926829268293,
+          "f1": 0.3793103448275862,
+          "support": 41
+        },
+        "B-ROUTING_NUMBER": {
+          "precision": 0.5084745762711864,
+          "recall": 0.5357142857142857,
+          "f1": 0.5217391304347826,
+          "support": 56
+        },
+        "B-SSN": {
+          "precision": 0.8821022727272727,
+          "recall": 0.8054474708171206,
+          "f1": 0.8420338983050848,
+          "support": 771
+        },
+        "B-STREET": {
+          "precision": 0.9233817701453104,
+          "recall": 0.8321428571428572,
+          "f1": 0.8753913587977458,
+          "support": 840
+        },
+        "B-STREET_ADDRESS": {
+          "precision": 0.7518207282913165,
+          "recall": 0.797859690844233,
+          "f1": 0.7741563311220075,
+          "support": 1682
+        },
+        "B-SWIFT_CODE": {
+          "precision": 0.7159090909090909,
+          "recall": 0.9402985074626866,
+          "f1": 0.8129032258064516,
+          "support": 67
+        },
+        "B-TAX_NUMBER": {
+          "precision": 0.884313725490196,
+          "recall": 0.7954144620811288,
+          "f1": 0.8375116063138347,
+          "support": 567
+        },
+        "B-TIME": {
+          "precision": 0.7840579710144927,
+          "recall": 0.7165562913907285,
+          "f1": 0.7487889273356402,
+          "support": 755
+        },
+        "B-USERNAME": {
+          "precision": 0.9016968987712113,
+          "recall": 0.8667041619797525,
+          "f1": 0.8838543160309722,
+          "support": 1778
+        },
+        "B-ZIPCODE": {
+          "precision": 0.8962025316455696,
+          "recall": 0.8623629719853837,
+          "f1": 0.8789571694599627,
+          "support": 821
+        },
+        "I-API_KEY": {
+          "precision": 0.95,
+          "recall": 0.8837209302325582,
+          "f1": 0.9156626506024096,
+          "support": 86
+        },
+        "I-BANK_ACCOUNT_NUMBER": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "I-BUILDING_NUMBER": {
+          "precision": 0.948051948051948,
+          "recall": 0.6759259259259259,
+          "f1": 0.7891891891891892,
+          "support": 108
+        },
+        "I-CITY": {
+          "precision": 0.9071076706544687,
+          "recall": 0.9194008559201141,
+          "f1": 0.9132128940843075,
+          "support": 1402
+        },
+        "I-COMPANY": {
+          "precision": 0.5819288389513109,
+          "recall": 0.44504117436448265,
+          "f1": 0.5043619395414891,
+          "support": 2793
+        },
+        "I-COORDINATES": {
+          "precision": 0.7677165354330708,
+          "recall": 0.5945121951219512,
+          "f1": 0.6701030927835051,
+          "support": 328
+        },
+        "I-CREDIT_CARD_NUMBER": {
+          "precision": 0.6222222222222222,
+          "recall": 0.7608695652173914,
+          "f1": 0.684596577017115,
+          "support": 184
+        },
+        "I-CUSTOMER_ID": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6785714285714286,
+          "f1": 0.672566371681416,
+          "support": 112
+        },
+        "I-DATE": {
+          "precision": 0.7129462268413918,
+          "recall": 0.7101384044109373,
+          "f1": 0.711539545633914,
+          "support": 8887
+        },
+        "I-DATETIME": {
+          "precision": 0.48535564853556484,
+          "recall": 0.4187725631768953,
+          "f1": 0.4496124031007752,
+          "support": 277
+        },
+        "I-DATE_OF_BIRTH": {
+          "precision": 0.8353934277962014,
+          "recall": 0.7735901730876605,
+          "f1": 0.8033048267864908,
+          "support": 3582
+        },
+        "I-DRIVER_LICENSE_NUMBER": {
+          "precision": 0.8970856102003643,
+          "recall": 0.9526112185686654,
+          "f1": 0.924015009380863,
+          "support": 1034
+        },
+        "I-EMAIL": {
+          "precision": 0.9698981850376273,
+          "recall": 0.9577095399409901,
+          "f1": 0.9637653268818387,
+          "support": 9151
+        },
+        "I-EMPLOYEE_ID": {
+          "precision": 0.5952380952380952,
+          "recall": 0.8064516129032258,
+          "f1": 0.684931506849315,
+          "support": 62
+        },
+        "I-FIRST_NAME": {
+          "precision": 0.919431279620853,
+          "recall": 0.8016528925619835,
+          "f1": 0.8565121412803532,
+          "support": 242
+        },
+        "I-FULL_NAME": {
+          "precision": 0.5232908458864426,
+          "recall": 0.5360873694207028,
+          "f1": 0.5296118212736015,
+          "support": 4212
+        },
+        "I-IBAN": {
+          "precision": 0.26666666666666666,
+          "recall": 0.47619047619047616,
+          "f1": 0.3418803418803419,
+          "support": 42
+        },
+        "I-IPV4": {
+          "precision": 0.6818181818181818,
+          "recall": 0.7352941176470589,
+          "f1": 0.7075471698113207,
+          "support": 306
+        },
+        "I-IPV6": {
+          "precision": 0.7395577395577395,
+          "recall": 0.86,
+          "f1": 0.7952443857331571,
+          "support": 700
+        },
+        "I-LAST_NAME": {
+          "precision": 0.6940298507462687,
+          "recall": 0.465,
+          "f1": 0.5568862275449101,
+          "support": 200
+        },
+        "I-PASSWORD": {
+          "precision": 0.9262650602409639,
+          "recall": 0.9006560449859419,
+          "f1": 0.9132810643858399,
+          "support": 2134
+        },
+        "I-PHONE_NUMBER": {
+          "precision": 0.9355690520200687,
+          "recall": 0.9629025682837342,
+          "f1": 0.9490390410500235,
+          "support": 7359
+        },
+        "I-SSN": {
+          "precision": 0.9175392670157068,
+          "recall": 0.924802110817942,
+          "f1": 0.9211563731931669,
+          "support": 3032
+        },
+        "I-STREET": {
+          "precision": 0.922365988909427,
+          "recall": 0.8990990990990991,
+          "f1": 0.9105839416058394,
+          "support": 1110
+        },
+        "I-STREET_ADDRESS": {
+          "precision": 0.7237649505980239,
+          "recall": 0.818994939390373,
+          "f1": 0.7684408127208481,
+          "support": 8497
+        },
+        "I-TAX_NUMBER": {
+          "precision": 0.9341840161182001,
+          "recall": 0.8910954516335682,
+          "f1": 0.9121311475409836,
+          "support": 1561
+        },
+        "I-TIME": {
+          "precision": 0.7793462109955424,
+          "recall": 0.7371749824314828,
+          "f1": 0.7576742506319971,
+          "support": 2846
+        },
+        "I-USERNAME": {
+          "precision": 0.9085365853658537,
+          "recall": 0.9322210636079249,
+          "f1": 0.9202264539372105,
+          "support": 959
+        },
+        "I-ZIPCODE": {
+          "precision": 0.9748427672955975,
+          "recall": 0.9393939393939394,
+          "f1": 0.9567901234567902,
+          "support": 165
+        }
+      },
+      "macro": {
+        "precision": 0.75445017772745,
+        "recall": 0.723702795013911,
+        "f1": 0.7338672257862141
+      },
+      "micro": {
+        "precision": 0.8093472555698252,
+        "recall": 0.791457807773373,
+        "f1": 0.800302571860817
+      },
+      "weighted": {
+        "precision": 0.8074394223923772,
+        "recall": 0.791457807773373,
+        "f1": 0.7976894574708748
+      },
+      "classification_report": "                         precision    recall  f1-score   support\n\n       B-ACCOUNT_NUMBER       0.83      0.78      0.80       914\n              B-API_KEY       0.82      0.65      0.73        51\n  B-BANK_ACCOUNT_NUMBER       0.67      0.73      0.70        51\n      B-BUILDING_NUMBER       0.82      0.64      0.72       707\n                 B-CITY       0.90      0.84      0.87      1819\n              B-COMPANY       0.61      0.43      0.50      1094\n          B-COORDINATES       0.74      0.59      0.66        44\n      B-CREDIT_CARD_CVV       0.57      0.42      0.48        48\n   B-CREDIT_CARD_NUMBER       0.91      0.93      0.92       608\n          B-CUSTOMER_ID       0.67      0.60      0.63        62\n                 B-DATE       0.71      0.65      0.68      2991\n             B-DATETIME       0.46      0.42      0.44        31\n        B-DATE_OF_BIRTH       0.84      0.77      0.80       921\nB-DRIVER_LICENSE_NUMBER       0.85      0.85      0.85       629\n                B-EMAIL       0.97      0.96      0.97      2036\n          B-EMPLOYEE_ID       0.68      0.64      0.66        61\n           B-FIRST_NAME       0.80      0.78      0.79      2890\n            B-FULL_NAME       0.54      0.45      0.49      2460\n                 B-IBAN       0.64      0.77      0.70        74\n       B-ID_CARD_NUMBER       0.83      0.85      0.84       876\n                 B-IPV4       0.69      0.71      0.70        51\n                 B-IPV6       0.69      0.82      0.75        50\n            B-LAST_NAME       0.77      0.61      0.68      1987\n      B-PASSPORT_NUMBER       0.47      0.49      0.48        63\n             B-PASSWORD       0.90      0.86      0.88       607\n         B-PHONE_NUMBER       0.94      0.96      0.95      1691\n           B-PIN_NUMBER       0.65      0.27      0.38        41\n       B-ROUTING_NUMBER       0.51      0.54      0.52        56\n                  B-SSN       0.88      0.81      0.84       771\n               B-STREET       0.92      0.83      0.88       840\n       B-STREET_ADDRESS       0.75      0.80      0.77      1682\n           B-SWIFT_CODE       0.72      0.94      0.81        67\n           B-TAX_NUMBER       0.88      0.80      0.84       567\n                 B-TIME       0.78      0.72      0.75       755\n             B-USERNAME       0.90      0.87      0.88      1778\n              B-ZIPCODE       0.90      0.86      0.88       821\n              I-API_KEY       0.95      0.88      0.92        86\n  I-BANK_ACCOUNT_NUMBER       0.00      0.00      0.00         4\n      I-BUILDING_NUMBER       0.95      0.68      0.79       108\n                 I-CITY       0.91      0.92      0.91      1402\n              I-COMPANY       0.58      0.45      0.50      2793\n          I-COORDINATES       0.77      0.59      0.67       328\n   I-CREDIT_CARD_NUMBER       0.62      0.76      0.68       184\n          I-CUSTOMER_ID       0.67      0.68      0.67       112\n                 I-DATE       0.71      0.71      0.71      8887\n             I-DATETIME       0.49      0.42      0.45       277\n        I-DATE_OF_BIRTH       0.84      0.77      0.80      3582\nI-DRIVER_LICENSE_NUMBER       0.90      0.95      0.92      1034\n                I-EMAIL       0.97      0.96      0.96      9151\n          I-EMPLOYEE_ID       0.60      0.81      0.68        62\n           I-FIRST_NAME       0.92      0.80      0.86       242\n            I-FULL_NAME       0.52      0.54      0.53      4212\n                 I-IBAN       0.27      0.48      0.34        42\n                 I-IPV4       0.68      0.74      0.71       306\n                 I-IPV6       0.74      0.86      0.80       700\n            I-LAST_NAME       0.69      0.47      0.56       200\n             I-PASSWORD       0.93      0.90      0.91      2134\n         I-PHONE_NUMBER       0.94      0.96      0.95      7359\n                  I-SSN       0.92      0.92      0.92      3032\n               I-STREET       0.92      0.90      0.91      1110\n       I-STREET_ADDRESS       0.72      0.82      0.77      8497\n           I-TAX_NUMBER       0.93      0.89      0.91      1561\n                 I-TIME       0.78      0.74      0.76      2846\n             I-USERNAME       0.91      0.93      0.92       959\n              I-ZIPCODE       0.97      0.94      0.96       165\n\n              micro avg       0.81      0.79      0.80     91569\n              macro avg       0.75      0.72      0.73     91569\n           weighted avg       0.81      0.79      0.80     91569\n"
+    },
+    "entity": {
+      "tp": 22292.0,
+      "fp": 5754.0,
+      "fn": 7906.0,
+      "precision": 0.7948370534122513,
+      "recall": 0.738194582422677,
+      "f1": 0.7654694045738617
+    }
+  },
+  "clean_test_summary": {
+    "token": {
+      "per_label": {
+        "B-ACCOUNT_NUMBER": {
+          "precision": 0.8492647058823529,
+          "recall": 0.7760358342665173,
+          "f1": 0.8110005851375073,
+          "support": 893
+        },
+        "B-API_KEY": {
+          "precision": 0.8947368421052632,
+          "recall": 0.6296296296296297,
+          "f1": 0.7391304347826086,
+          "support": 27
+        },
+        "B-BANK_ACCOUNT_NUMBER": {
+          "precision": 1.0,
+          "recall": 0.6896551724137931,
+          "f1": 0.8163265306122449,
+          "support": 29
+        },
+        "B-BUILDING_NUMBER": {
+          "precision": 0.8975903614457831,
+          "recall": 0.6422413793103449,
+          "f1": 0.7487437185929648,
+          "support": 696
+        },
+        "B-CITY": {
+          "precision": 0.9367488931056294,
+          "recall": 0.8371961560203505,
+          "f1": 0.8841791044776119,
+          "support": 1769
+        },
+        "B-COMPANY": {
+          "precision": 0.802013422818792,
+          "recall": 0.4458955223880597,
+          "f1": 0.5731414868105515,
+          "support": 536
+        },
+        "B-COORDINATES": {
+          "precision": 0.8,
+          "recall": 0.6,
+          "f1": 0.6857142857142857,
+          "support": 20
+        },
+        "B-CREDIT_CARD_CVV": {
+          "precision": 0.4,
+          "recall": 0.21052631578947367,
+          "f1": 0.27586206896551724,
+          "support": 19
+        },
+        "B-CREDIT_CARD_NUMBER": {
+          "precision": 0.9238938053097345,
+          "recall": 0.9422382671480144,
+          "f1": 0.9329758713136729,
+          "support": 554
+        },
+        "B-CUSTOMER_ID": {
+          "precision": 1.0,
+          "recall": 0.6521739130434783,
+          "f1": 0.7894736842105263,
+          "support": 23
+        },
+        "B-DATE": {
+          "precision": 0.8078034682080925,
+          "recall": 0.6477404403244496,
+          "f1": 0.7189710610932476,
+          "support": 863
+        },
+        "B-DATETIME": {
+          "precision": 0.875,
+          "recall": 0.5,
+          "f1": 0.6363636363636364,
+          "support": 14
+        },
+        "B-DATE_OF_BIRTH": {
+          "precision": 0.8545454545454545,
+          "recall": 0.754320987654321,
+          "f1": 0.801311475409836,
+          "support": 810
+        },
+        "B-DRIVER_LICENSE_NUMBER": {
+          "precision": 0.8892921960072595,
+          "recall": 0.8477508650519031,
+          "f1": 0.8680248007085917,
+          "support": 578
+        },
+        "B-EMAIL": {
+          "precision": 0.9947460595446584,
+          "recall": 0.9861111111111112,
+          "f1": 0.990409764603313,
+          "support": 1728
+        },
+        "B-EMPLOYEE_ID": {
+          "precision": 0.9166666666666666,
+          "recall": 0.5238095238095238,
+          "f1": 0.6666666666666666,
+          "support": 21
+        },
+        "B-FIRST_NAME": {
+          "precision": 0.8545732874091083,
+          "recall": 0.7859908482928546,
+          "f1": 0.8188485515218189,
+          "support": 2841
+        },
+        "B-FULL_NAME": {
+          "precision": 0.8358974358974359,
+          "recall": 0.5280777537796977,
+          "f1": 0.6472534745201853,
+          "support": 926
+        },
+        "B-IBAN": {
+          "precision": 0.84,
+          "recall": 0.8076923076923077,
+          "f1": 0.8235294117647058,
+          "support": 26
+        },
+        "B-ID_CARD_NUMBER": {
+          "precision": 0.8598574821852731,
+          "recall": 0.8467836257309942,
+          "f1": 0.8532704773129052,
+          "support": 855
+        },
+        "B-IPV4": {
+          "precision": 0.8421052631578947,
+          "recall": 0.6666666666666666,
+          "f1": 0.7441860465116279,
+          "support": 24
+        },
+        "B-IPV6": {
+          "precision": 0.9411764705882353,
+          "recall": 0.8,
+          "f1": 0.8648648648648649,
+          "support": 20
+        },
+        "B-LAST_NAME": {
+          "precision": 0.8183716075156576,
+          "recall": 0.6090108751941999,
+          "f1": 0.6983372921615202,
+          "support": 1931
+        },
+        "B-PASSPORT_NUMBER": {
+          "precision": 0.41379310344827586,
+          "recall": 0.48,
+          "f1": 0.4444444444444444,
+          "support": 25
+        },
+        "B-PASSWORD": {
+          "precision": 0.9215328467153284,
+          "recall": 0.8676975945017182,
+          "f1": 0.8938053097345132,
+          "support": 582
+        },
+        "B-PHONE_NUMBER": {
+          "precision": 0.9733727810650887,
+          "recall": 0.9798957557706627,
+          "f1": 0.9766233766233766,
+          "support": 1343
+        },
+        "B-PIN_NUMBER": {
+          "precision": 0.6666666666666666,
+          "recall": 0.3,
+          "f1": 0.41379310344827586,
+          "support": 20
+        },
+        "B-ROUTING_NUMBER": {
+          "precision": 0.5,
+          "recall": 0.5652173913043478,
+          "f1": 0.5306122448979592,
+          "support": 23
+        },
+        "B-SSN": {
+          "precision": 0.9069400630914827,
+          "recall": 0.8098591549295775,
+          "f1": 0.8556547619047619,
+          "support": 710
+        },
+        "B-STREET": {
+          "precision": 0.9542857142857143,
+          "recall": 0.8329177057356608,
+          "f1": 0.8894806924101198,
+          "support": 802
+        },
+        "B-STREET_ADDRESS": {
+          "precision": 0.8819320214669052,
+          "recall": 0.7888,
+          "f1": 0.8327702702702703,
+          "support": 625
+        },
+        "B-SWIFT_CODE": {
+          "precision": 1.0,
+          "recall": 0.9642857142857143,
+          "f1": 0.9818181818181818,
+          "support": 28
+        },
+        "B-TAX_NUMBER": {
+          "precision": 0.9028925619834711,
+          "recall": 0.7989031078610603,
+          "f1": 0.8477206595538312,
+          "support": 547
+        },
+        "B-TIME": {
+          "precision": 0.7151898734177216,
+          "recall": 0.6277777777777778,
+          "f1": 0.6686390532544378,
+          "support": 180
+        },
+        "B-USERNAME": {
+          "precision": 0.9902660609993511,
+          "recall": 0.8695156695156695,
+          "f1": 0.9259708737864077,
+          "support": 1755
+        },
+        "B-ZIPCODE": {
+          "precision": 0.9194630872483222,
+          "recall": 0.8616352201257862,
+          "f1": 0.8896103896103896,
+          "support": 795
+        },
+        "I-API_KEY": {
+          "precision": 0.9230769230769231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "support": 48
+        },
+        "I-BUILDING_NUMBER": {
+          "precision": 0.948051948051948,
+          "recall": 0.6886792452830188,
+          "f1": 0.7978142076502732,
+          "support": 106
+        },
+        "I-CITY": {
+          "precision": 0.9465763732129421,
+          "recall": 0.9195906432748538,
+          "f1": 0.9328883945124212,
+          "support": 1368
+        },
+        "I-COMPANY": {
+          "precision": 0.7710557532621589,
+          "recall": 0.4727272727272727,
+          "f1": 0.5861136158701533,
+          "support": 1375
+        },
+        "I-COORDINATES": {
+          "precision": 0.8571428571428571,
+          "recall": 0.6428571428571429,
+          "f1": 0.7346938775510204,
+          "support": 140
+        },
+        "I-CREDIT_CARD_NUMBER": {
+          "precision": 0.6964285714285714,
+          "recall": 0.6290322580645161,
+          "f1": 0.6610169491525424,
+          "support": 62
+        },
+        "I-CUSTOMER_ID": {
+          "precision": 1.0,
+          "recall": 0.8421052631578947,
+          "f1": 0.9142857142857143,
+          "support": 38
+        },
+        "I-DATE": {
+          "precision": 0.8054649265905384,
+          "recall": 0.6956674885523072,
+          "f1": 0.7465507465507466,
+          "support": 2839
+        },
+        "I-DATETIME": {
+          "precision": 0.8840579710144928,
+          "recall": 0.48412698412698413,
+          "f1": 0.6256410256410256,
+          "support": 126
+        },
+        "I-DATE_OF_BIRTH": {
+          "precision": 0.8512221041445271,
+          "recall": 0.7628571428571429,
+          "f1": 0.8046207935710699,
+          "support": 3150
+        },
+        "I-DRIVER_LICENSE_NUMBER": {
+          "precision": 0.9937888198757764,
+          "recall": 0.9489916963226572,
+          "f1": 0.970873786407767,
+          "support": 843
+        },
+        "I-EMAIL": {
+          "precision": 0.9972174373923414,
+          "recall": 0.9879233394591757,
+          "f1": 0.9925486317177712,
+          "support": 7618
+        },
+        "I-EMPLOYEE_ID": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1": 0.8421052631578947,
+          "support": 20
+        },
+        "I-FIRST_NAME": {
+          "precision": 0.9509803921568627,
+          "recall": 0.8083333333333333,
+          "f1": 0.8738738738738738,
+          "support": 240
+        },
+        "I-FULL_NAME": {
+          "precision": 0.8625,
+          "recall": 0.5857385398981324,
+          "f1": 0.6976744186046512,
+          "support": 1767
+        },
+        "I-IBAN": {
+          "precision": 1.0,
+          "recall": 0.7857142857142857,
+          "f1": 0.88,
+          "support": 14
+        },
+        "I-IPV4": {
+          "precision": 0.8487394957983193,
+          "recall": 0.7013888888888888,
+          "f1": 0.7680608365019012,
+          "support": 144
+        },
+        "I-IPV6": {
+          "precision": 0.9831932773109243,
+          "recall": 0.8357142857142857,
+          "f1": 0.9034749034749034,
+          "support": 280
+        },
+        "I-LAST_NAME": {
+          "precision": 0.8165137614678899,
+          "recall": 0.5174418604651163,
+          "f1": 0.6334519572953736,
+          "support": 172
+        },
+        "I-PASSWORD": {
+          "precision": 0.9641916798314902,
+          "recall": 0.9006394490900148,
+          "f1": 0.9313326551373347,
+          "support": 2033
+        },
+        "I-PHONE_NUMBER": {
+          "precision": 0.979495000847314,
+          "recall": 0.9858434248678151,
+          "f1": 0.9826589595375722,
+          "support": 5863
+        },
+        "I-SSN": {
+          "precision": 0.9485776805251641,
+          "recall": 0.9252934898612594,
+          "f1": 0.9367909238249594,
+          "support": 2811
+        },
+        "I-STREET": {
+          "precision": 0.9452191235059761,
+          "recall": 0.8969754253308129,
+          "f1": 0.9204655674102813,
+          "support": 1058
+        },
+        "I-STREET_ADDRESS": {
+          "precision": 0.8720653283429738,
+          "recall": 0.818849840255591,
+          "f1": 0.8446202010215851,
+          "support": 3130
+        },
+        "I-TAX_NUMBER": {
+          "precision": 0.9463414634146341,
+          "recall": 0.8934210526315789,
+          "f1": 0.9191201353637902,
+          "support": 1520
+        },
+        "I-TIME": {
+          "precision": 0.6716417910447762,
+          "recall": 0.6240369799691834,
+          "f1": 0.646964856230032,
+          "support": 649
+        },
+        "I-USERNAME": {
+          "precision": 0.9977477477477478,
+          "recall": 0.9395546129374337,
+          "f1": 0.9677771709448388,
+          "support": 943
+        },
+        "I-ZIPCODE": {
+          "precision": 0.9870967741935484,
+          "recall": 0.9386503067484663,
+          "f1": 0.9622641509433962,
+          "support": 163
+        }
+      },
+      "macro": {
+        "precision": 0.8737170983289251,
+        "recall": 0.7423157271799192,
+        "f1": 0.7965189417517229
+      },
+      "micro": {
+        "precision": 0.9191651810635117,
+        "recall": 0.8346250694921351,
+        "f1": 0.8748575297152308
+      },
+      "weighted": {
+        "precision": 0.9137751049570333,
+        "recall": 0.8346250694921351,
+        "f1": 0.8693683543514845
+      },
+      "classification_report": "                         precision    recall  f1-score   support\n\n       B-ACCOUNT_NUMBER       0.85      0.78      0.81       893\n              B-API_KEY       0.89      0.63      0.74        27\n  B-BANK_ACCOUNT_NUMBER       1.00      0.69      0.82        29\n      B-BUILDING_NUMBER       0.90      0.64      0.75       696\n                 B-CITY       0.94      0.84      0.88      1769\n              B-COMPANY       0.80      0.45      0.57       536\n          B-COORDINATES       0.80      0.60      0.69        20\n      B-CREDIT_CARD_CVV       0.40      0.21      0.28        19\n   B-CREDIT_CARD_NUMBER       0.92      0.94      0.93       554\n          B-CUSTOMER_ID       1.00      0.65      0.79        23\n                 B-DATE       0.81      0.65      0.72       863\n             B-DATETIME       0.88      0.50      0.64        14\n        B-DATE_OF_BIRTH       0.85      0.75      0.80       810\nB-DRIVER_LICENSE_NUMBER       0.89      0.85      0.87       578\n                B-EMAIL       0.99      0.99      0.99      1728\n          B-EMPLOYEE_ID       0.92      0.52      0.67        21\n           B-FIRST_NAME       0.85      0.79      0.82      2841\n            B-FULL_NAME       0.84      0.53      0.65       926\n                 B-IBAN       0.84      0.81      0.82        26\n       B-ID_CARD_NUMBER       0.86      0.85      0.85       855\n                 B-IPV4       0.84      0.67      0.74        24\n                 B-IPV6       0.94      0.80      0.86        20\n            B-LAST_NAME       0.82      0.61      0.70      1931\n      B-PASSPORT_NUMBER       0.41      0.48      0.44        25\n             B-PASSWORD       0.92      0.87      0.89       582\n         B-PHONE_NUMBER       0.97      0.98      0.98      1343\n           B-PIN_NUMBER       0.67      0.30      0.41        20\n       B-ROUTING_NUMBER       0.50      0.57      0.53        23\n                  B-SSN       0.91      0.81      0.86       710\n               B-STREET       0.95      0.83      0.89       802\n       B-STREET_ADDRESS       0.88      0.79      0.83       625\n           B-SWIFT_CODE       1.00      0.96      0.98        28\n           B-TAX_NUMBER       0.90      0.80      0.85       547\n                 B-TIME       0.72      0.63      0.67       180\n             B-USERNAME       0.99      0.87      0.93      1755\n              B-ZIPCODE       0.92      0.86      0.89       795\n              I-API_KEY       0.92      1.00      0.96        48\n      I-BUILDING_NUMBER       0.95      0.69      0.80       106\n                 I-CITY       0.95      0.92      0.93      1368\n              I-COMPANY       0.77      0.47      0.59      1375\n          I-COORDINATES       0.86      0.64      0.73       140\n   I-CREDIT_CARD_NUMBER       0.70      0.63      0.66        62\n          I-CUSTOMER_ID       1.00      0.84      0.91        38\n                 I-DATE       0.81      0.70      0.75      2839\n             I-DATETIME       0.88      0.48      0.63       126\n        I-DATE_OF_BIRTH       0.85      0.76      0.80      3150\nI-DRIVER_LICENSE_NUMBER       0.99      0.95      0.97       843\n                I-EMAIL       1.00      0.99      0.99      7618\n          I-EMPLOYEE_ID       0.89      0.80      0.84        20\n           I-FIRST_NAME       0.95      0.81      0.87       240\n            I-FULL_NAME       0.86      0.59      0.70      1767\n                 I-IBAN       1.00      0.79      0.88        14\n                 I-IPV4       0.85      0.70      0.77       144\n                 I-IPV6       0.98      0.84      0.90       280\n            I-LAST_NAME       0.82      0.52      0.63       172\n             I-PASSWORD       0.96      0.90      0.93      2033\n         I-PHONE_NUMBER       0.98      0.99      0.98      5863\n                  I-SSN       0.95      0.93      0.94      2811\n               I-STREET       0.95      0.90      0.92      1058\n       I-STREET_ADDRESS       0.87      0.82      0.84      3130\n           I-TAX_NUMBER       0.95      0.89      0.92      1520\n                 I-TIME       0.67      0.62      0.65       649\n             I-USERNAME       1.00      0.94      0.97       943\n              I-ZIPCODE       0.99      0.94      0.96       163\n\n              micro avg       0.92      0.83      0.87     61158\n              macro avg       0.87      0.74      0.80     61158\n           weighted avg       0.91      0.83      0.87     61158\n"
+    },
+    "entity": {
+      "tp": 17686.0,
+      "fp": 2203.0,
+      "fn": 4952.0,
+      "precision": 0.8892352556689628,
+      "recall": 0.7812527608445976,
+      "f1": 0.8317539445528723
+    }
+  },
+  "status": "completed"
+}

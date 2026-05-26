@@ -1,0 +1,701 @@
+{
+  "run_name": "svm_hybrid_hpc_20260511_132650",
+  "args": {
+    "parquet_path": "/work/SVM_supercomputer/0000.parquet",
+    "model_output_path": "",
+    "output_dir": "/work/SVM_supercomputer/svm_hpc_runs",
+    "run_name": "",
+    "execution_profile": "three_way",
+    "dev_mode": false,
+    "max_rows": null,
+    "sample_mode": "random",
+    "sample_random_state": 42,
+    "test_size": 0.1,
+    "validation_size": 0.1,
+    "max_features": null,
+    "min_df": null,
+    "max_iter": 60000,
+    "grid_c_values": "0.01,0.1,1.0,10.0,100.0",
+    "calibration_cv": 3,
+    "c": null,
+    "n_jobs": 256,
+    "max_workers": 32,
+    "memory_limit_gb": 60.0,
+    "skip_cv": false,
+    "skip_final_train": false,
+    "skip_test": false,
+    "no_save": false,
+    "diagnostics_only": false,
+    "memory_estimate_sample_rows": 5000,
+    "max_estimated_feature_gb": 24.0,
+    "allow_large_memory_build": false
+  },
+  "max_rows_resolved": null,
+  "max_features_resolved": 80000,
+  "selected_c": 1.0,
+  "stats": {
+    "rows_with_annotations": 266109,
+    "pairs_total": 598132,
+    "binary::NON_PII": 375343,
+    "hybrid::NON_PII": 375343,
+    "binary::PII": 222789,
+    "hybrid::STREET_ADDRESS": 48139,
+    "target::STREET_ADDRESS": 48139,
+    "hybrid::PHONE_NUMBER": 30286,
+    "target::PHONE_NUMBER": 30286,
+    "hybrid::CREDIT_CARD_NUMBER": 11258,
+    "target::CREDIT_CARD_NUMBER": 11258,
+    "hybrid::EMAIL": 39853,
+    "target::EMAIL": 39853,
+    "hybrid::ID_CARD_NUMBER": 16136,
+    "target::ID_CARD_NUMBER": 16136,
+    "hybrid::PASSWORD": 11445,
+    "target::PASSWORD": 11445,
+    "hybrid::DRIVER_LICENSE_NUMBER": 10960,
+    "target::DRIVER_LICENSE_NUMBER": 10960,
+    "hybrid::SOCIAL_SECURITY_NUMBER": 13193,
+    "target::SOCIAL_SECURITY_NUMBER": 13193,
+    "hybrid::ACCOUNT_NUMBER": 15922,
+    "target::ACCOUNT_NUMBER": 15922,
+    "hybrid::TAX_NUMBER": 10466,
+    "target::TAX_NUMBER": 10466,
+    "hybrid::BANK_ACCOUNT_NUMBER": 1200,
+    "target::BANK_ACCOUNT_NUMBER": 1200,
+    "hybrid::PIN_NUMBER": 1037,
+    "target::PIN_NUMBER": 1037,
+    "hybrid::CUSTOMER_ID": 1375,
+    "target::CUSTOMER_ID": 1375,
+    "hybrid::SWIFT_CODE": 1433,
+    "target::SWIFT_CODE": 1433,
+    "hybrid::IBAN": 1500,
+    "target::IBAN": 1500,
+    "hybrid::CREDIT_CARD_CVV": 994,
+    "target::CREDIT_CARD_CVV": 994,
+    "hybrid::API_KEY": 822,
+    "target::API_KEY": 822,
+    "hybrid::IPV4": 1355,
+    "target::IPV4": 1355,
+    "hybrid::IPV6": 1032,
+    "target::IPV6": 1032,
+    "hybrid::EMPLOYEE_ID": 1315,
+    "target::EMPLOYEE_ID": 1315,
+    "hybrid::ROUTING_NUMBER": 1134,
+    "target::ROUTING_NUMBER": 1134,
+    "hybrid::COORDINATES": 724,
+    "target::COORDINATES": 724,
+    "hybrid::PASSPORT_NUMBER": 1210,
+    "target::PASSPORT_NUMBER": 1210,
+    "rows_without_usable_annotations": 41
+  },
+  "model_output_path": "/work/SVM_supercomputer/svm_hpc_runs/svm_hybrid_hpc_20260511_132650/svm_pii_classifier.pkl",
+  "saved_model": true,
+  "validation_report": {
+    "NON_PII": {
+      "precision": 0.9870538191233587,
+      "recall": 0.9953110430265086,
+      "f1-score": 0.9911652340019103,
+      "support": 37535.0
+    },
+    "ACCOUNT_NUMBER": {
+      "precision": 0.7221350078492935,
+      "recall": 0.8668341708542714,
+      "f1-score": 0.7878960890665144,
+      "support": 1592.0
+    },
+    "API_KEY": {
+      "precision": 0.961038961038961,
+      "recall": 0.9024390243902439,
+      "f1-score": 0.9308176100628931,
+      "support": 82.0
+    },
+    "BANK_ACCOUNT_NUMBER": {
+      "precision": 0.9724770642201835,
+      "recall": 0.8833333333333333,
+      "f1-score": 0.925764192139738,
+      "support": 120.0
+    },
+    "COORDINATES": {
+      "precision": 0.9863013698630136,
+      "recall": 1.0,
+      "f1-score": 0.993103448275862,
+      "support": 72.0
+    },
+    "CREDIT_CARD_CVV": {
+      "precision": 0.5833333333333334,
+      "recall": 0.0707070707070707,
+      "f1-score": 0.12612612612612611,
+      "support": 99.0
+    },
+    "CREDIT_CARD_NUMBER": {
+      "precision": 0.9300758213984835,
+      "recall": 0.9804618117229129,
+      "f1-score": 0.9546044098573282,
+      "support": 1126.0
+    },
+    "CUSTOMER_ID": {
+      "precision": 0.9847328244274809,
+      "recall": 0.9347826086956522,
+      "f1-score": 0.9591078066914498,
+      "support": 138.0
+    },
+    "DRIVER_LICENSE_NUMBER": {
+      "precision": 0.9026047565118913,
+      "recall": 0.7271897810218978,
+      "f1-score": 0.8054573016675088,
+      "support": 1096.0
+    },
+    "EMAIL": {
+      "precision": 0.9997488068324542,
+      "recall": 0.998745294855709,
+      "f1-score": 0.9992467988953051,
+      "support": 3985.0
+    },
+    "EMPLOYEE_ID": {
+      "precision": 0.9914529914529915,
+      "recall": 0.8787878787878788,
+      "f1-score": 0.9317269076305221,
+      "support": 132.0
+    },
+    "IBAN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 150.0
+    },
+    "ID_CARD_NUMBER": {
+      "precision": 0.7986834887547998,
+      "recall": 0.9021065675340768,
+      "f1-score": 0.8472505091649695,
+      "support": 1614.0
+    },
+    "IPV4": {
+      "precision": 0.9710144927536232,
+      "recall": 0.9925925925925926,
+      "f1-score": 0.9816849816849816,
+      "support": 135.0
+    },
+    "IPV6": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 103.0
+    },
+    "PASSPORT_NUMBER": {
+      "precision": 0.9821428571428571,
+      "recall": 0.45454545454545453,
+      "f1-score": 0.6214689265536724,
+      "support": 121.0
+    },
+    "PASSWORD": {
+      "precision": 0.9895104895104895,
+      "recall": 0.988646288209607,
+      "f1-score": 0.9890782000873743,
+      "support": 1145.0
+    },
+    "PHONE_NUMBER": {
+      "precision": 0.9713541666666666,
+      "recall": 0.9851436117530538,
+      "f1-score": 0.9782002950336011,
+      "support": 3029.0
+    },
+    "PIN_NUMBER": {
+      "precision": 0.875,
+      "recall": 0.20192307692307693,
+      "f1-score": 0.328125,
+      "support": 104.0
+    },
+    "ROUTING_NUMBER": {
+      "precision": 0.9557522123893806,
+      "recall": 0.9557522123893806,
+      "f1-score": 0.9557522123893806,
+      "support": 113.0
+    },
+    "SOCIAL_SECURITY_NUMBER": {
+      "precision": 0.9211691762621789,
+      "recall": 0.7884761182714177,
+      "f1-score": 0.8496732026143791,
+      "support": 1319.0
+    },
+    "STREET_ADDRESS": {
+      "precision": 0.9802421924792861,
+      "recall": 0.9584545076859161,
+      "f1-score": 0.9692259216468858,
+      "support": 4814.0
+    },
+    "SWIFT_CODE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 143.0
+    },
+    "TAX_NUMBER": {
+      "precision": 0.9002267573696145,
+      "recall": 0.7583572110792741,
+      "f1-score": 0.8232244686365993,
+      "support": 1047.0
+    },
+    "accuracy": 0.9672986257397933,
+    "macro avg": {
+      "precision": 0.9319187745575143,
+      "recall": 0.8426912357658054,
+      "f1-score": 0.8645291517594584,
+      "support": 59814.0
+    },
+    "weighted avg": {
+      "precision": 0.9679326316547153,
+      "recall": 0.9672986257397933,
+      "f1-score": 0.9660179846133646,
+      "support": 59814.0
+    }
+  },
+  "validation_summary": {
+    "accuracy": 0.9672986257397933,
+    "macro_f1": 0.8645291517594584,
+    "weighted_f1": 0.9660179846133646,
+    "labels": {
+      "ACCOUNT_NUMBER": {
+        "precision": 0.7221350078492935,
+        "recall": 0.8668341708542714,
+        "f1": 0.7878960890665144,
+        "support": 1592
+      },
+      "API_KEY": {
+        "precision": 0.961038961038961,
+        "recall": 0.9024390243902439,
+        "f1": 0.9308176100628931,
+        "support": 82
+      },
+      "BANK_ACCOUNT_NUMBER": {
+        "precision": 0.9724770642201835,
+        "recall": 0.8833333333333333,
+        "f1": 0.925764192139738,
+        "support": 120
+      },
+      "COORDINATES": {
+        "precision": 0.9863013698630136,
+        "recall": 1.0,
+        "f1": 0.993103448275862,
+        "support": 72
+      },
+      "CREDIT_CARD_CVV": {
+        "precision": 0.5833333333333334,
+        "recall": 0.0707070707070707,
+        "f1": 0.12612612612612611,
+        "support": 99
+      },
+      "CREDIT_CARD_NUMBER": {
+        "precision": 0.9300758213984835,
+        "recall": 0.9804618117229129,
+        "f1": 0.9546044098573282,
+        "support": 1126
+      },
+      "CUSTOMER_ID": {
+        "precision": 0.9847328244274809,
+        "recall": 0.9347826086956522,
+        "f1": 0.9591078066914498,
+        "support": 138
+      },
+      "DRIVER_LICENSE_NUMBER": {
+        "precision": 0.9026047565118913,
+        "recall": 0.7271897810218978,
+        "f1": 0.8054573016675088,
+        "support": 1096
+      },
+      "EMAIL": {
+        "precision": 0.9997488068324542,
+        "recall": 0.998745294855709,
+        "f1": 0.9992467988953051,
+        "support": 3985
+      },
+      "EMPLOYEE_ID": {
+        "precision": 0.9914529914529915,
+        "recall": 0.8787878787878788,
+        "f1": 0.9317269076305221,
+        "support": 132
+      },
+      "IBAN": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 150
+      },
+      "ID_CARD_NUMBER": {
+        "precision": 0.7986834887547998,
+        "recall": 0.9021065675340768,
+        "f1": 0.8472505091649695,
+        "support": 1614
+      },
+      "IPV4": {
+        "precision": 0.9710144927536232,
+        "recall": 0.9925925925925926,
+        "f1": 0.9816849816849816,
+        "support": 135
+      },
+      "IPV6": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 103
+      },
+      "PASSPORT_NUMBER": {
+        "precision": 0.9821428571428571,
+        "recall": 0.45454545454545453,
+        "f1": 0.6214689265536724,
+        "support": 121
+      },
+      "PASSWORD": {
+        "precision": 0.9895104895104895,
+        "recall": 0.988646288209607,
+        "f1": 0.9890782000873743,
+        "support": 1145
+      },
+      "PHONE_NUMBER": {
+        "precision": 0.9713541666666666,
+        "recall": 0.9851436117530538,
+        "f1": 0.9782002950336011,
+        "support": 3029
+      },
+      "PIN_NUMBER": {
+        "precision": 0.875,
+        "recall": 0.20192307692307693,
+        "f1": 0.328125,
+        "support": 104
+      },
+      "ROUTING_NUMBER": {
+        "precision": 0.9557522123893806,
+        "recall": 0.9557522123893806,
+        "f1": 0.9557522123893806,
+        "support": 113
+      },
+      "SOCIAL_SECURITY_NUMBER": {
+        "precision": 0.9211691762621789,
+        "recall": 0.7884761182714177,
+        "f1": 0.8496732026143791,
+        "support": 1319
+      },
+      "STREET_ADDRESS": {
+        "precision": 0.9802421924792861,
+        "recall": 0.9584545076859161,
+        "f1": 0.9692259216468858,
+        "support": 4814
+      },
+      "SWIFT_CODE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 143
+      },
+      "TAX_NUMBER": {
+        "precision": 0.9002267573696145,
+        "recall": 0.7583572110792741,
+        "f1": 0.8232244686365993,
+        "support": 1047
+      }
+    }
+  },
+  "test_report": {
+    "NON_PII": {
+      "precision": 0.9816271580170002,
+      "recall": 0.9907020114559745,
+      "f1-score": 0.9861437076521209,
+      "support": 37535.0
+    },
+    "ACCOUNT_NUMBER": {
+      "precision": 0.5924548352816154,
+      "recall": 0.7003768844221105,
+      "f1-score": 0.6419113413932067,
+      "support": 1592.0
+    },
+    "API_KEY": {
+      "precision": 0.9558823529411765,
+      "recall": 0.7926829268292683,
+      "f1-score": 0.8666666666666667,
+      "support": 82.0
+    },
+    "BANK_ACCOUNT_NUMBER": {
+      "precision": 0.9433962264150944,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.5780346820809249,
+      "support": 120.0
+    },
+    "COORDINATES": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 72.0
+    },
+    "CREDIT_CARD_CVV": {
+      "precision": 0.625,
+      "recall": 0.050505050505050504,
+      "f1-score": 0.09345794392523364,
+      "support": 99.0
+    },
+    "CREDIT_CARD_NUMBER": {
+      "precision": 0.8424938474159147,
+      "recall": 0.9120781527531083,
+      "f1-score": 0.8759061833688699,
+      "support": 1126.0
+    },
+    "CUSTOMER_ID": {
+      "precision": 0.7807017543859649,
+      "recall": 0.644927536231884,
+      "f1-score": 0.7063492063492064,
+      "support": 138.0
+    },
+    "DRIVER_LICENSE_NUMBER": {
+      "precision": 0.5878136200716846,
+      "recall": 0.4489051094890511,
+      "f1-score": 0.5090532850491464,
+      "support": 1096.0
+    },
+    "EMAIL": {
+      "precision": 0.9992466097438473,
+      "recall": 0.9984943538268507,
+      "f1-score": 0.9988703401531317,
+      "support": 3985.0
+    },
+    "EMPLOYEE_ID": {
+      "precision": 0.7962962962962963,
+      "recall": 0.6564885496183206,
+      "f1-score": 0.7196652719665272,
+      "support": 131.0
+    },
+    "IBAN": {
+      "precision": 0.9932885906040269,
+      "recall": 0.9866666666666667,
+      "f1-score": 0.9899665551839465,
+      "support": 150.0
+    },
+    "ID_CARD_NUMBER": {
+      "precision": 0.6306706114398422,
+      "recall": 0.7924411400247832,
+      "f1-score": 0.7023613399231191,
+      "support": 1614.0
+    },
+    "IPV4": {
+      "precision": 0.9246575342465754,
+      "recall": 0.9926470588235294,
+      "f1-score": 0.9574468085106383,
+      "support": 136.0
+    },
+    "IPV6": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 103.0
+    },
+    "PASSPORT_NUMBER": {
+      "precision": 0.1111111111111111,
+      "recall": 0.008264462809917356,
+      "f1-score": 0.015384615384615385,
+      "support": 121.0
+    },
+    "PASSWORD": {
+      "precision": 0.9844606946983546,
+      "recall": 0.9406113537117904,
+      "f1-score": 0.9620366234926306,
+      "support": 1145.0
+    },
+    "PHONE_NUMBER": {
+      "precision": 0.940095087163233,
+      "recall": 0.9792010564542754,
+      "f1-score": 0.9592496765847348,
+      "support": 3029.0
+    },
+    "PIN_NUMBER": {
+      "precision": 0.5,
+      "recall": 0.04807692307692308,
+      "f1-score": 0.08771929824561403,
+      "support": 104.0
+    },
+    "ROUTING_NUMBER": {
+      "precision": 0.21212121212121213,
+      "recall": 0.12389380530973451,
+      "f1-score": 0.1564245810055866,
+      "support": 113.0
+    },
+    "SOCIAL_SECURITY_NUMBER": {
+      "precision": 0.7629427792915532,
+      "recall": 0.6368460955269143,
+      "f1-score": 0.6942148760330579,
+      "support": 1319.0
+    },
+    "STREET_ADDRESS": {
+      "precision": 0.9584212747994935,
+      "recall": 0.9432904029912754,
+      "f1-score": 0.9507956448911222,
+      "support": 4814.0
+    },
+    "SWIFT_CODE": {
+      "precision": 0.9591836734693877,
+      "recall": 0.986013986013986,
+      "f1-score": 0.9724137931034482,
+      "support": 143.0
+    },
+    "TAX_NUMBER": {
+      "precision": 0.693950177935943,
+      "recall": 0.5587392550143266,
+      "f1-score": 0.6190476190476191,
+      "support": 1047.0
+    },
+    "accuracy": 0.9362523823853948,
+    "macro avg": {
+      "precision": 0.782325643643722,
+      "recall": 0.6920216436759336,
+      "f1-score": 0.7101300025004654,
+      "support": 59814.0
+    },
+    "weighted avg": {
+      "precision": 0.933638929864818,
+      "recall": 0.9362523823853948,
+      "f1-score": 0.9329927719516262,
+      "support": 59814.0
+    }
+  },
+  "test_summary": {
+    "accuracy": 0.9362523823853948,
+    "macro_f1": 0.7101300025004654,
+    "weighted_f1": 0.9329927719516262,
+    "labels": {
+      "ACCOUNT_NUMBER": {
+        "precision": 0.5924548352816154,
+        "recall": 0.7003768844221105,
+        "f1": 0.6419113413932067,
+        "support": 1592
+      },
+      "API_KEY": {
+        "precision": 0.9558823529411765,
+        "recall": 0.7926829268292683,
+        "f1": 0.8666666666666667,
+        "support": 82
+      },
+      "BANK_ACCOUNT_NUMBER": {
+        "precision": 0.9433962264150944,
+        "recall": 0.4166666666666667,
+        "f1": 0.5780346820809249,
+        "support": 120
+      },
+      "COORDINATES": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 72
+      },
+      "CREDIT_CARD_CVV": {
+        "precision": 0.625,
+        "recall": 0.050505050505050504,
+        "f1": 0.09345794392523364,
+        "support": 99
+      },
+      "CREDIT_CARD_NUMBER": {
+        "precision": 0.8424938474159147,
+        "recall": 0.9120781527531083,
+        "f1": 0.8759061833688699,
+        "support": 1126
+      },
+      "CUSTOMER_ID": {
+        "precision": 0.7807017543859649,
+        "recall": 0.644927536231884,
+        "f1": 0.7063492063492064,
+        "support": 138
+      },
+      "DRIVER_LICENSE_NUMBER": {
+        "precision": 0.5878136200716846,
+        "recall": 0.4489051094890511,
+        "f1": 0.5090532850491464,
+        "support": 1096
+      },
+      "EMAIL": {
+        "precision": 0.9992466097438473,
+        "recall": 0.9984943538268507,
+        "f1": 0.9988703401531317,
+        "support": 3985
+      },
+      "EMPLOYEE_ID": {
+        "precision": 0.7962962962962963,
+        "recall": 0.6564885496183206,
+        "f1": 0.7196652719665272,
+        "support": 131
+      },
+      "IBAN": {
+        "precision": 0.9932885906040269,
+        "recall": 0.9866666666666667,
+        "f1": 0.9899665551839465,
+        "support": 150
+      },
+      "ID_CARD_NUMBER": {
+        "precision": 0.6306706114398422,
+        "recall": 0.7924411400247832,
+        "f1": 0.7023613399231191,
+        "support": 1614
+      },
+      "IPV4": {
+        "precision": 0.9246575342465754,
+        "recall": 0.9926470588235294,
+        "f1": 0.9574468085106383,
+        "support": 136
+      },
+      "IPV6": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 103
+      },
+      "PASSPORT_NUMBER": {
+        "precision": 0.1111111111111111,
+        "recall": 0.008264462809917356,
+        "f1": 0.015384615384615385,
+        "support": 121
+      },
+      "PASSWORD": {
+        "precision": 0.9844606946983546,
+        "recall": 0.9406113537117904,
+        "f1": 0.9620366234926306,
+        "support": 1145
+      },
+      "PHONE_NUMBER": {
+        "precision": 0.940095087163233,
+        "recall": 0.9792010564542754,
+        "f1": 0.9592496765847348,
+        "support": 3029
+      },
+      "PIN_NUMBER": {
+        "precision": 0.5,
+        "recall": 0.04807692307692308,
+        "f1": 0.08771929824561403,
+        "support": 104
+      },
+      "ROUTING_NUMBER": {
+        "precision": 0.21212121212121213,
+        "recall": 0.12389380530973451,
+        "f1": 0.1564245810055866,
+        "support": 113
+      },
+      "SOCIAL_SECURITY_NUMBER": {
+        "precision": 0.7629427792915532,
+        "recall": 0.6368460955269143,
+        "f1": 0.6942148760330579,
+        "support": 1319
+      },
+      "STREET_ADDRESS": {
+        "precision": 0.9584212747994935,
+        "recall": 0.9432904029912754,
+        "f1": 0.9507956448911222,
+        "support": 4814
+      },
+      "SWIFT_CODE": {
+        "precision": 0.9591836734693877,
+        "recall": 0.986013986013986,
+        "f1": 0.9724137931034482,
+        "support": 143
+      },
+      "TAX_NUMBER": {
+        "precision": 0.693950177935943,
+        "recall": 0.5587392550143266,
+        "f1": 0.6190476190476191,
+        "support": 1047
+      }
+    }
+  },
+  "status": "completed"
+}
