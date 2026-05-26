@@ -58,7 +58,7 @@ python -m pip install -r requirements.txt
 
 Node er kun relevant for dele af `report_tools/`, hvor `.mjs`-scripts bruges.
 
-GUI-scriptet under `hybrid/gui/` kraever desuden `PyQt5`. Det er ikke pin'et i den nuvaerende `requirements.txt`, saa det skal installeres separat, hvis GUI'en skal koeres.
+GUI-scriptet under `hybrid/gui/` kraever desuden `PyQt5`, som nu er tilfoejet til `requirements.txt`.
 
 ## Typiske koersler
 
